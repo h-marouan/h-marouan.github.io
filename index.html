@@ -179,6 +179,10 @@
                 <img src="assets/images/magasin-intelligent/magasin-intelligent.jpeg" alt="Illustration du magasin intelligent" loading="lazy">
                 <div class="project-card-content"><h3>Magasin intelligent</h3><p>Distribution contrôlée de pièces de rechange, casier par casier.</p><a href="#magasin-intelligent">Découvrir <span aria-hidden="true">→</span></a></div>
             </article>
+            <article class="project-card">
+                <img src="assets/images/lora-mesh-alert.jpeg" alt="Système LORA-MESH-ALERT installé sur un site industriel" loading="lazy">
+                <div class="project-card-content"><h3>LORA-MESH-ALERT</h3><p>Diffusion maillée d’alertes incendie sur un site industriel.</p><a href="#lora-mesh-alert">Découvrir <span aria-hidden="true">→</span></a></div>
+            </article>
         </div>
 
         <article class="project-detail" id="smart-viewer">
@@ -272,6 +276,28 @@
                 <h4>Objectif</h4>
                 <p>Rendre la préparation des commandes plus ciblée et traçable, avec un retour d’état permettant de confirmer l’ouverture puis la fermeture du casier demandé.</p>
             </div>
+        </article>
+
+        <article class="project-detail" id="lora-mesh-alert">
+            <div class="project-header">
+                <p class="eyebrow">05 · Sécurité industrielle &amp; communication radio</p>
+                <h3>LORA-MESH-ALERT — diffusion maillée d’alertes incendie</h3>
+                <p>Un système de diffusion d’alertes incendie pour un site industriel composé de plusieurs bâtiments répartis sur environ 2 km. En réseau maillé, chaque unité reçoit le message chiffré et le relaie aux autres unités afin d’étendre sa diffusion. Le système intègre des mécanismes visant à limiter les fausses alertes.</p>
+            </div>
+            <div class="project-body">
+                <h4>Fonctionnement</h4>
+                <ul>
+                    <li>Les unités communiquent entre elles par LoRa selon une architecture maillée.</li>
+                    <li>Chaque carte reçoit le message d’alerte chiffré et le retransmet aux autres unités du réseau.</li>
+                    <li>Un relais permet de déclencher l’alarme.</li>
+                    <li>Des mécanismes de validation contribuent à éviter les fausses alertes.</li>
+                </ul>
+                <h4>Technologies</h4>
+                <div class="tech-list"><span>Arduino Nano</span><span>Module LoRa SX1278</span><span>Convertisseur de niveau CJMCU 3,3 V / 5 V</span><span>Réseau maillé</span><span>Relais d’alarme</span><span>Conception PCB</span><span>Altium Designer</span></div>
+                <h4>Conception électronique</h4>
+                <p>La carte PCB conçue sous Altium Designer regroupe les éléments nécessaires à la communication LoRa, au traitement par Arduino Nano et au déclenchement de l’alarme.</p>
+            </div>
+            <img class="project-image" src="assets/images/lora-mesh-pcb.jpg" alt="Carte PCB du système LORA-MESH-ALERT" loading="lazy">
         </article>
     </div>
 </section>
